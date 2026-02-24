@@ -1,0 +1,55 @@
+# Xcode
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+
+# CocoaPods (if ever used)
+Pods/
+
+# macOS
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Environment / Secrets
+.env
+.env.*
+*.pem
+*.p12
+*.key
+credentials.json
+
+# Node.js (backend)
+node_modules/
+dist/
+npm-debug.log*
+yarn-error.log*
+.yarn/cache/
+.pnp.*
+
+# Claude Code
+.claude/
+
+# Misc
+*.log
+*.tmp
+*.bak
+Thumbs.db
